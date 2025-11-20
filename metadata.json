@@ -1,0 +1,8 @@
+{
+  "name": "Copy of  AuraLife Ai Website OR",
+  "description": "A modern, AI-driven health and wellness platform featuring real-time conversational AI, intelligent health insights, and community resources.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ]
+}
